@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Marlene 👋
 
-<!--
-**MarRe222/MarRe222** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Data Science MSc student at Stockholm University with a strong interest in analytics, machine learning, and data‑driven decision support. My background is in insights and reporting, and I enjoy creating structure and clarity from complex datasets.
 
-Here are some ideas to get you started:
+### 🔍 What I’m working on
+- Applying statistical modelling and machine learning methods in academic and personal projects  
+- Exploring how AI and data analytics can support smarter processes and decision making  
+- Building dashboards and visualisations that make information easy to understand and act on  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📚 Current focus
+- Improving my skills in machine learning and model evaluation  
+- Working with real‑world datasets to strengthen my analytical workflow  
+- Learning more about AI‑assisted processes and GenAI applications  
+
+### 📫 Get in touch
+Feel free to reach out if you want to discuss data, analytics, or interesting projects.
