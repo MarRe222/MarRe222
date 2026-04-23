@@ -1,6 +1,6 @@
 # Hi, I'm Marlene 👋
 
-I am a Data Science MSc student at Stockholm University with a strong interest in analytics, machine learning, and data‑driven decision support. My background is in insights and reporting, and I enjoy creating structure and clarity from complex datasets.
+I am a Data Science MSc student at Stockholm University with a strong interest in analytics, machine learning, and data‑driven decision support. My background is in marketing, business and statistics, and I enjoy creating structure and clarity from complex datasets.
 
 ### 🔍 What I’m working on
 - Applying statistical modelling and machine learning methods in academic and personal projects  
